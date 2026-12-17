@@ -10,6 +10,7 @@
 body {
     font-family: Arial, sans-serif;
     line-height: 40px;
+    text-align: justify;
     color: #333;
     background-color: #f4f6f9;
 }
@@ -37,6 +38,11 @@ nav a {
 
 nav a:hover {
     color: #8ecae6;
+}
+
+nav button{
+    background-color: #87a9d2;
+    margin: 0 15px;
 }
 
 /* Konten utama */
